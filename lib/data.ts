@@ -19,6 +19,7 @@ export const navLinks = [
   { label: "Process", href: "/about#process" },
   { label: "Pricing", href: "/pricing" },
   { label: "FAQ", href: "/faq" },
+  { label: "Careers", href: "/careers" },
   { label: "Contact", href: "/contact" },
 ];
 
