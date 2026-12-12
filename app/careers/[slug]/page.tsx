@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const position = getPosition(slug);
   if (!position) return {};
   return {
-    title: `${position.title} Internship`,
+    title: position.title,
     description: position.summary,
     alternates: { canonical: `/careers/${position.slug}` },
   };
